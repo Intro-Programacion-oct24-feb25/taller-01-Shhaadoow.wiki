@@ -17,4 +17,8 @@ Los pasos para crear un proyecto en **NetBeans** son los siguientes:
 ## 5. Ingresamos un nuevo nombre al proyecto en la sección de Project Name y luego elegimos la opción Finish
 ![image](https://github.com/user-attachments/assets/2640662b-f548-4d13-9452-4bb3d1e527e8)
 
-## 6. 
+## 6. Debajo de la línea de código la cual dice // TODO code application logic here Dejamos un espacio en el cual irá el código a ejecutar el cuál será System.out.println("Hola mundo"); importante no olvidarse el punto y coma del final ya que sin este el código no será leído
+![image](https://github.com/user-attachments/assets/21f29169-fe6f-49f4-ad46-1a7360ce2f27)
+
+## 7. 
+
