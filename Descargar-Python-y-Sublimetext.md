@@ -9,7 +9,7 @@
 ### 5. Si la instalación se realizó con éxito nos mostrará la versión que hemos descargado de python
 
 
-Descargar PyCharm
+# Descargar PyCharm
 ### 1. Dirigirse a https://www.jetbrains.com/pycharm/download/?section=windows y seleccionar la opción de download PyCharm
 ### ![image](https://github.com/user-attachments/assets/f5184f17-caad-449c-bb6e-0e7740c95793)
 ### 2. Nos llevará a otra pestaña en la cual ahí ya empezará la descarga de PyCharm
