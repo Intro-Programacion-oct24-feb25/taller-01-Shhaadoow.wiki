@@ -8,3 +8,8 @@
 ### 4. Al momento de dar click aparecerá una sección de condiciones de licencia, elegimos la opción instalar que está situada en la parte derecha baja de la pantalla
 ### 5. Esperamos un momento y java ya estará instalado en nuestros dispositivos.
 
+# Como instalar NetBeans de manera correcta
+1. Nos dirigimos a https://netbeans.apache.org/front/main/index.html y seleccionamos la opción de Download Apache NetBeans 23 situada en la parte izquierda superior de la pantalla
+![image](https://github.com/user-attachments/assets/a6dd64c9-aae4-4dfb-80ed-4c96c5715cc3)
+
+
